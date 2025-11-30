@@ -1,11 +1,11 @@
 import { NgModule } from '@angular/core';
 import { RouterModule } from '@angular/router';
-import { CrudComponent } from './crud.component';
+import { ProdutoComponent } from './produtos.component';
 
 @NgModule({
 	imports: [RouterModule.forChild([
-		{ path: '', component: CrudComponent }
+		{ path: '', component: ProdutoComponent }
 	])],
 	exports: [RouterModule]
 })
-export class CrudRoutingModule { }
+export class ProdutoRoutingModule { }
